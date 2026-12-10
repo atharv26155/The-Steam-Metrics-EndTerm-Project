@@ -25,10 +25,6 @@ This Part 2 (End-Term) project extends our [Mid-Term confirmatory analysis](READ
 ---
 
 
-```
-
----
-
 ## 3. Experimental Protocol & Methodological Guardrails
 
 1. **Split Once, Before Anything Else:** Cleaned records (`65,449`) are split **80/20 stratified by `has_rec`** (`SEED = 558`) *before* any vocabulary extraction or scaling (`X_train`: `52,359` rows; `X_test`: `13,090` rows).
