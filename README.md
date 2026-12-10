@@ -24,20 +24,7 @@ This Part 2 (End-Term) project extends our [Mid-Term confirmatory analysis](READ
 
 ---
 
-## 2. Deliverable Files
 
-```text
-.
-├── steam_metrics_endterm_part2_final.ipynb          # Final executed Part 2 notebook (8/8 cells, 0 warnings)
-├── Steam_Games_EndTerm_Presentation_Final.pptx      # Final 8-slide presentation with team details & math formatting
-├── final_experiment_results.json                    # Single-source-of-truth results exported from final run
-├── final_plots/                                     # High-DPI (200 DPI) PNGs for Plots 1–5 & sensitivity histogram
-├── FINAL_CHANGELOG.md                               # Detailed changelog of notebook & presentation updates
-├── GUIDELINE_COMPLIANCE_REPORT.md                   # 30-item compliance audit against CSE558_EndTerm_Guidelines.pdf
-├── NOTEBOOK_PPT_CONSISTENCY_REPORT.md               # Cross-check confirming exact notebook–PPT synchronization
-├── README_PART2.md                                  # Part 2 documentation (this file)
-├── steam_metrics_analysis_final .ipynb              # Original Part 1 (Mid-Term) notebook (preserved)
-└── README.md                                        # Original Part 1 (Mid-Term) documentation (preserved)
 ```
 
 ---
